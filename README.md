@@ -6,7 +6,7 @@ English | [Русский](README.ru.md)
 
 [LIVE DEMO](YOUR_LIVE_DEMO_URL)
 
-![picture](/public/demo.JPG)
+![picture](/public/demo1.jpg)
 
 ## Features
 
