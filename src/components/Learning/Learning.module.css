@@ -1,0 +1,48 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item {
+  display: flex;
+  gap: 5px;
+  font-size: 28px;
+  color: var(--main-text-color);
+}
+
+@media (min-width: 768px) {
+  .item {
+    font-size: 32px;
+  }
+}
+@media (min-width: 1024px) {
+  .item {
+    font-size: 40px;
+  }
+}
+
+.button {
+  width: 100%;
+  max-width: 480px;
+  font-size: 16px;
+  padding: 3px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  background: var(--background-gradient);
+  transition: var(--transition);
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.6);
+  color: var(--main-text-color);
+}
+
+.button:hover {
+  background-color: rgb(230, 227, 227);
+}

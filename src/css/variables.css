@@ -1,0 +1,128 @@
+:root {
+  /* ===== Background ===== */
+  --color-bg: #0e1628;
+  --color-surface: #141e31;
+  --color-surface-secondary: #1a253a;
+  --color-surface-hover: #202d45;
+
+  /* ===== Borders ===== */
+  --color-border: #2c3a56;
+  --color-border-hover: #425170;
+
+  /* ===== Text ===== */
+  --color-text: #f5f7fb;
+  --color-text-secondary: #b4bed0;
+  --color-text-muted: #7e8aa0;
+  --color-text-inverse: #ffffff;
+
+  /* ===== Primary ===== */
+  --color-primary: #7c4dff;
+  --color-primary-hover: #8d66ff;
+  --color-primary-active: #6a3ef4;
+  --color-primary-light: rgba(124, 77, 255, 0.18);
+
+  /* ===== Success ===== */
+  --color-success: #5bd64d;
+  --color-success-bg: rgba(91, 214, 77, 0.18);
+
+  /* ===== Warning ===== */
+  --color-warning: #ffb020;
+  --color-warning-bg: rgba(255, 176, 32, 0.15);
+
+  /* ===== Error ===== */
+  --color-error: #ff5d5d;
+  --color-error-bg: rgba(255, 93, 93, 0.15);
+
+  /* ===== Info ===== */
+  --color-info: #61a6ff;
+
+  /* ===== Progress ===== */
+  --color-progress-bg: #2b3550;
+  --color-progress: #7c4dff;
+
+  /* ===== Shadow ===== */
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.5);
+
+  /* ===== Radius ===== */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+
+  /* Font sizes */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+  --text-xl: 28px;
+  --text-2xl: 36px;
+
+  /* Font weights */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* Animation */
+  --transition: 0.25s ease;
+}
+
+.light {
+  /* ===== Background ===== */
+  --color-bg: #f7f8fc;
+  --color-surface: #ffffff;
+  --color-surface-secondary: #f4f5f9;
+  --color-surface-hover: #f0f2f8;
+
+  /* ===== Borders ===== */
+  --color-border: #e3e7f0;
+  --color-border-hover: #c9d2e3;
+
+  /* ===== Text ===== */
+  --color-text: #1e2430;
+  --color-text-secondary: #6b7280;
+  --color-text-muted: #9ca3af;
+  --color-text-inverse: #ffffff;
+
+  /* ===== Primary ===== */
+  --color-primary: #6d42f5;
+  --color-primary-hover: #5b35da;
+  --color-primary-active: #4a28c9;
+  --color-primary-light: #f2ecff;
+
+  /* ===== Success ===== */
+  --color-success: #76d957;
+  --color-success-bg: #eaf9e6;
+
+  /* ===== Warning ===== */
+  --color-warning: #f6a623;
+  --color-warning-bg: #fff5e5;
+
+  /* ===== Error ===== */
+  --color-error: #f44336;
+  --color-error-bg: #ffeaea;
+
+  /* ===== Info ===== */
+  --color-info: #4f8ef7;
+
+  /* ===== Progress ===== */
+  --color-progress-bg: #e8eaf4;
+  --color-progress: #6d42f5;
+
+  /* ===== Shadow ===== */
+  --shadow-sm: 0 2px 8px rgba(18, 25, 38, 0.06);
+  --shadow-md: 0 8px 20px rgba(18, 25, 38, 0.08);
+  --shadow-lg: 0 12px 32px rgba(18, 25, 38, 0.12);
+}
