@@ -36,7 +36,7 @@ export default function ChangeLangBtn() {
   ));
   return (
     <>
-      <div className={styles.wrapper}>
+      <div className={styles.languageButton}>
         <img src={icon} alt="icon" onClick={() => setIsOpen(!isOpen)} />
         <AnimatePresence>
           {isOpen && <ul className={styles.list}>{elements}</ul>}

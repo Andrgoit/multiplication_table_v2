@@ -9,6 +9,7 @@ lerna-debug.log*
 
 node_modules/
 template/
+example/
 dist
 dist-ssr
 *.local

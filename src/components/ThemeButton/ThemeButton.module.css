@@ -1,19 +1,24 @@
-.buttonwrapper {
-  cursor: pointer;
+.themeButton {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 30px;
-  height: 30px;
-  padding: 5px;
-  border-radius: 10px;
-  background: var(--background-gradient);
-  border: 1px solid #c5c5c5;
-  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.6);
-  color: var(--main-text-color);
-  transition: var(--transition);
+  width: 40px;
+  height: 40px;
+  fill: var(--color-text);
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2);
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition);
 }
 
-.buttonwrapper:active {
-  scale: 0.9;
+.themeButton:hover {
+  transform: translateY(-3px);
+}
+
+.themeButton:active {
+  transform: translateY(0px);
 }

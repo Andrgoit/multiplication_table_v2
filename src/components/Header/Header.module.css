@@ -2,11 +2,11 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding-top: 20px;
-  padding-bottom: 20px;
-  background: var(--background-gradient), url("/src/assets/img/header-img.jpg");
+  padding-top: var(--space-5);
+  padding-bottom: var(--space-5);
+  background-color: var(--color-bg);
   background-size: cover;
-  transition: var(--transition);
+  /* transition: var(--transition); */
 }
 .wrapper {
   display: flex;

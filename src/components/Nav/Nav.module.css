@@ -1,33 +1,36 @@
 .nav {
-  display: flex;
+  display: none;
   flex: 1;
   justify-content: center;
+
+  @media (min-width: 479px) {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+  }
 }
 
 .navList {
-  max-width: 300px;
+  max-width: 500px;
   min-width: 250px;
   width: 100%;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-around;
 }
 
 .navLink {
   display: block;
-  padding: 5px;
-  border: 1px solid var(--main-text-color);
-  border-radius: 10px;
-  backdrop-filter: blur(5px);
-  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.6);
-  background: var(--background-gradient);
-  color: var(--main-text-color);
-  transition: var(--transition);
+  color: var(--color-text);
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  /* transition: var(--transition); */
 }
 
 .active {
   composes: navLink;
-  background: var(--background-gradient);
-  text-decoration: underline;
-  transition: var(--transition);
+  color: var(--color-primary-active);
+  /* text-decoration: underline; */
+  /* transition: var(--transition); */
 }

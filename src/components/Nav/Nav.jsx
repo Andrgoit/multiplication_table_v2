@@ -2,7 +2,7 @@ import { NavLink } from "react-router";
 import styles from "./Nav.module.css";
 
 export default function Nav({ navItems = [] }) {
-  const elements = navItems.map(({ id, label, href }) => (
+  const elements = navItems.map(({ id, label, href, icon }) => (
     <li key={id}>
       <NavLink
         to={href}
@@ -10,7 +10,7 @@ export default function Nav({ navItems = [] }) {
           isActive ? styles.active : styles.navLink
         }
       >
-        {label}
+        {icon} {label}
       </NavLink>
     </li>
   ));

@@ -8,12 +8,12 @@ export default function SoundButton() {
   const { isSoundOn, soundToggler } = useContext(SoundContext);
 
   return (
-    <div onClick={soundToggler} className={styles.container}>
+    <button onClick={soundToggler} className={styles.soundButton}>
       {isSoundOn ? (
-        <GoUnmute size={26} color="#00da00" />
+        <GoUnmute size={26} color={`var(--color-success)`} />
       ) : (
         <GoMute size={26} />
       )}
-    </div>
+    </button>
   );
 }

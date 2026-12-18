@@ -3,13 +3,16 @@ import { useTranslation } from "react-i18next";
 import { Nav, ButtonsBlock, Logo, SettingsButton } from "@/components";
 import styles from "./Header.module.css";
 
+import { IoHomeOutline, IoBookOutline } from "react-icons/io5";
+import { BsFillPencilFill } from "react-icons/bs";
+
 export default function Header() {
   const { t } = useTranslation();
 
   const navItems = [
-    { id: 1, label: t("nav.home"), href: "/" },
-    { id: 2, label: t("nav.learning"), href: "learning" },
-    { id: 3, label: t("nav.testing"), href: "testing" },
+    { id: 1, label: t("nav.home"), href: "/", icon: <IoHomeOutline/>},
+    { id: 2, label: t("nav.learning"), href: "learning", icon:<IoBookOutline/> },
+    { id: 3, label: t("nav.testing"), href: "testing", icon: <BsFillPencilFill/> },
   ];
 
   return (

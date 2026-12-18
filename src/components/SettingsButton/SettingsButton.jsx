@@ -10,7 +10,7 @@ export default function SettingsButton() {
     setIsOpen(!isOpen);
   };
   return (
-    <div className={styles.button}>
+    <button className={styles.settingsButton}>
       <GoGear size={26} onClick={closeHandler} />
       {isOpen ? (
         <Modal closeModal={closeHandler}>
@@ -19,6 +19,6 @@ export default function SettingsButton() {
           </div>
         </Modal>
       ) : null}
-    </div>
+    </button>
   );
 }
